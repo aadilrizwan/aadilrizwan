@@ -52,14 +52,14 @@
         <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
       <br>Git
     </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br>HTML
+      <td align="center" width="96">
+       <img src="https://skillicons.dev/icons?i=solidity" width="48" height="48" alt="solidity" />
+      <br>Solidity
     </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" />
+  <br>Rust
+</td>
       <td align="center" width="96">
        <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="firebase" />
       <br>Firebase
@@ -140,19 +140,22 @@
        <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="vscode" />
       <br>Vs code
     </td>
-                    <td align="center" width="96">
-       <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="flask" />
-      <br>Flask
-    </td>
-      <td align="center" width="96">
-       <img src="https://skillicons.dev/icons?i=solidity" width="48" height="48" alt="solidity" />
-      <br>Solidity
-    </td>
-<td align="center" width="96">
-  <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" />
-  <br>Rust
+    <td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
+  <br>Docker
 </td>
-    
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu" />
+  <br>Ubuntu
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
+  <br>Redis
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
+  <br>Linux
+</td>
 </tr>
   <tr>
   </tr>
