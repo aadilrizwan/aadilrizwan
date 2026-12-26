@@ -83,10 +83,10 @@
         <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="tailwind" />
       <br>Tailwind
     </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=jquery" width="48" height="48" alt="jquery" />
-      <br>JQuery
-    </td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=prometheus" width="48" height="48" alt="Prometheus" />
+  <br>Prometheus
+</td>
         <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="postgresql" />
       <br>PostgreSQL
@@ -122,14 +122,14 @@
     </td>
       </tr>
   <tr>
-          <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="redux" />
-      <br>Redux
-    </td>
-            <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=npm" width="48" height="48" alt="npm" />
-      <br>Npm
-    </td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=grafana" width="48" height="48" alt="Grafana" />
+  <br>Grafana
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" />
+  <br>AWS
+</td>
             <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=bun" width="48" height="48" alt="bun" />
       <br>Bun
